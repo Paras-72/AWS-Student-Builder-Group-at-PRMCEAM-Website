@@ -1,0 +1,6 @@
+{
+  "name": "AWS Student Builder Group",
+  "description": "Where Students Meet the Cloud. A student cloud computing club at PRMCEAM.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
