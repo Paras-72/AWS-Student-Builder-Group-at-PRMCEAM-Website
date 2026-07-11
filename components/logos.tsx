@@ -159,10 +159,10 @@ export function SbgFullLogoLockup({ className = "", awsStyle, chipStyle, subtitl
       
       {/* Professional Typographic Brand Label Lockup */}
       <div className="flex flex-col justify-center select-none font-sans leading-none min-w-0 overflow-hidden border-b border-white/20 pb-0.5 sm:pb-1">
-        <span className="font-bold tracking-wide text-[10px] sm:text-[13px] text-white truncate">
+        <span className="font-bold tracking-wide text-[12px] sm:text-[13px] text-white truncate">
           Student Builder Group
         </span>
-        <span style={subtitleStyle} className="font-semibold tracking-[0.14em] text-[7.5px] sm:text-[9.5px] text-white/70 mt-[2px] sm:mt-[3px] truncate">
+        <span style={subtitleStyle} className="font-semibold tracking-[0.14em] text-[8.5px] sm:text-[9.5px] text-white/70 mt-[2px] sm:mt-[3px] truncate">
           AT PRMCEAM
         </span>
       </div>
