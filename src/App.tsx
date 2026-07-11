@@ -46,7 +46,7 @@ const teamMembers = [
     role: 'AWS SBG Lead',
     status: 'Core Team',
     image: sbgLeadParas,
-    link: 'https://linkedin.com/'
+    link: 'https://www.linkedin.com/in/paras-shendre/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BAiDat2sKQwSjBmGIZd2Jdg%3D%3D'
   },
   {
     id: '02',
@@ -270,7 +270,7 @@ export default function App() {
         <div className="flex items-center gap-4">
           <a
             href="#join"
-            className="h-[28px] px-[14px] rounded-full border border-[#006FEE]/50 text-[#006FEE] text-[13px] font-medium hover:bg-[#006FEE] hover:text-white transition-all inline-flex items-center"
+            className="h-[28px] px-[14px] rounded-full border border-[#006FEE]/50 text-[#006FEE] text-[13px] font-medium hover:bg-[#006FEE] hover:text-white transition-all inline-flex items-center justify-center whitespace-nowrap shrink-0"
           >
             Join →
           </a>
@@ -367,10 +367,12 @@ export default function App() {
                 
                 <div className="flex items-center gap-6">
                   <a
-                    href="#join"
+                    href="https://forms.gle/vikqGQMEV2GQrGV86"
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className="px-5 py-2.5 bg-[#006FEE] text-white font-medium text-[14px] rounded-lg transition-all duration-300 hover:brightness-110 hover:-translate-y-0.5 inline-block"
                   >
-                    Join the Community
+                    Apply Now
                   </a>
                   <a
                     href="#about"
@@ -593,10 +595,12 @@ export default function App() {
                   </p>
                   <div className="flex flex-col sm:flex-row items-center gap-4">
                     <a
-                      href="#join"
+                      href="https://forms.gle/vikqGQMEV2GQrGV86"
+                      target="_blank"
+                      rel="noopener noreferrer"
                       className="px-6 py-2.5 bg-[#006FEE] text-white font-medium text-[14px] rounded-lg transition-all duration-300 hover:brightness-110 hover:-translate-y-0.5 inline-block shadow-lg shadow-[#006FEE]/20"
                     >
-                      Join the Community
+                      Apply Now
                     </a>
                     <a
                       href="#team"
