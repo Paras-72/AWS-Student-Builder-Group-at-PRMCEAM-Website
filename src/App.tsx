@@ -244,14 +244,14 @@ export default function App() {
       {/* FIXED NAVBAR */}
       <nav
         ref={navbarRef}
-        className={`fixed top-0 left-0 w-full h-[64px] z-[1000] border-b transition-all duration-300 flex items-center justify-between px-6 sm:px-12 ${
+        className={`fixed top-0 left-0 w-full h-[64px] z-[1000] border-b transition-all duration-300 flex items-center justify-between px-3 sm:px-12 ${
           isScrolled
             ? 'bg-[#08090C]/90 backdrop-blur-md border-white/[0.08]'
             : 'bg-transparent border-white/[0.04]'
         }`}
         style={{ opacity: hasEntered ? 1 : 0 }}
       >
-        <a href="#home" className="hover:opacity-90 transition-opacity">
+        <a href="#home" className="hover:opacity-90 transition-opacity min-w-0">
           <SbgFullLogoLockup awsStyle={{ width: '58px' }} chipStyle={{ width: '34px', height: '35px' }} subtitleStyle={{ width: '154.115px', height: '12.5px' }} />
         </a>
 
@@ -267,16 +267,16 @@ export default function App() {
         </div>
 
         {/* Navbar Action & Mobile Trigger */}
-        <div className="flex items-center gap-4">
+        <div className="flex items-center gap-2 sm:gap-4 shrink-0">
           <a
             href="#join"
-            className="h-[28px] px-[14px] rounded-full border border-[#006FEE]/50 text-[#006FEE] text-[13px] font-medium hover:bg-[#006FEE] hover:text-white transition-all inline-flex items-center justify-center whitespace-nowrap shrink-0"
+            className="hidden sm:inline-flex h-[28px] px-[14px] rounded-full border border-[#006FEE]/50 text-[#006FEE] text-[13px] font-medium hover:bg-[#006FEE] hover:text-white transition-all items-center justify-center whitespace-nowrap shrink-0"
           >
             Join →
           </a>
           <button
             onClick={() => setIsMobileMenuOpen(true)}
-            className="md:hidden flex flex-col justify-between w-4 h-2.5 bg-transparent"
+            className="md:hidden flex flex-col justify-between w-4 h-2.5 bg-transparent shrink-0"
             aria-label="Open mobile menu"
           >
             <span className="w-full h-[1px] bg-[#F0F0F0]"></span>
@@ -335,6 +335,13 @@ export default function App() {
             onClick={() => setIsMobileMenuOpen(false)}
           >
             Join Us
+          </a>
+          <a
+            href="#join"
+            className="sm:hidden mt-2 w-full py-2.5 rounded-full border border-[#006FEE]/50 bg-[#006FEE]/10 text-[#006FEE] text-[15px] font-medium text-center hover:bg-[#006FEE] hover:text-white transition-all"
+            onClick={() => setIsMobileMenuOpen(false)}
+          >
+            Join →
           </a>
         </div>
       </div>
