@@ -155,8 +155,7 @@ export default function PoweredByAws() {
         </div>
       </div>
 
-      {/* Small label below the card */}
-      <span className="partner-label">Cloud Infrastructure Partner</span>
+      {/* Label removed per design update */}
     </div>
   );
 }

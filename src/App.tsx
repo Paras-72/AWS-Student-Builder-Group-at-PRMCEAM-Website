@@ -66,32 +66,24 @@ const teamMembers = [
   },
   {
     id: '04',
-    name: 'Technical Lead',
-    role: 'Technical Support & Operations',
+    name: 'Event Management Lead',
+    role: 'Planning & Logistics',
     status: 'Applications Open',
     image: placeholderImg,
     link: 'https://docs.google.com/forms/d/e/1FAIpQLSda4NXVpV4Hi5KM6Fdx4pTyd6QaUDPuZVEyOUB6XV4gaRDimw/viewform?usp=publish-editor'
   },
   {
     id: '05',
-    name: 'Design Lead',
-    role: 'Brand & Creative Director',
+    name: 'Graphics Design / Social Media Lead',
+    role: 'Visuals & Marketing',
     status: 'Applications Open',
     image: placeholderImg,
     link: 'https://docs.google.com/forms/d/e/1FAIpQLSda4NXVpV4Hi5KM6Fdx4pTyd6QaUDPuZVEyOUB6XV4gaRDimw/viewform?usp=publish-editor'
   },
   {
     id: '06',
-    name: 'Events Lead',
-    role: 'Community & Relations',
-    status: 'Applications Open',
-    image: placeholderImg,
-    link: 'https://docs.google.com/forms/d/e/1FAIpQLSda4NXVpV4Hi5KM6Fdx4pTyd6QaUDPuZVEyOUB6XV4gaRDimw/viewform?usp=publish-editor'
-  },
-  {
-    id: '07',
-    name: 'Partnerships Lead',
-    role: 'Sponsorships & Outreach',
+    name: 'Editor',
+    role: 'Content & Media',
     status: 'Applications Open',
     image: placeholderImg,
     link: 'https://docs.google.com/forms/d/e/1FAIpQLSda4NXVpV4Hi5KM6Fdx4pTyd6QaUDPuZVEyOUB6XV4gaRDimw/viewform?usp=publish-editor'
@@ -404,7 +396,7 @@ export default function App() {
             <div ref={statsRef} className="mt-16 w-full">
               <div className="w-full h-[1px] bg-white/[0.06] mb-6"></div>
               <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 font-medium text-[13px] text-[#6B7280]">
-                <span>100+ Students</span>
+                <span>Student-Led Community</span>
                 <span className="hidden sm:inline text-white/10">·</span>
                 <span>Cloud Focused</span>
                 <span className="hidden sm:inline text-white/10">·</span>
